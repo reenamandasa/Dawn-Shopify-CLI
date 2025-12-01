@@ -11,28 +11,41 @@
   "name": "t:sections.header.name",
   "type": "header",
   "sections": {
-    "announcement-bar": {
-      "type": "announcement-bar",
+    "custom_marquee_HCnXmU": {
+      "type": "custom-marquee",
       "blocks": {
-        "announcement-bar-0": {
-          "type": "announcement",
+        "text_D4tAf4": {
+          "type": "text",
           "settings": {
-            "text": "Welcome to our store",
-            "link": ""
+            "new_text": "Welcome to store"
+          }
+        },
+        "text_DeikgP": {
+          "type": "text",
+          "settings": {
+            "new_text": "Free Shipping"
+          }
+        },
+        "text_NTDGTC": {
+          "type": "text",
+          "settings": {
+            "new_text": "Get 10% off"
           }
         }
       },
       "block_order": [
-        "announcement-bar-0"
+        "text_D4tAf4",
+        "text_DeikgP",
+        "text_NTDGTC"
       ],
+      "name": "Marquee",
       "settings": {
-        "auto_rotate": false,
-        "change_slides_speed": 5,
-        "color_scheme": "scheme-1",
-        "show_line_separator": true,
-        "show_social": false,
-        "enable_country_selector": false,
-        "enable_language_selector": false
+        "colorBackground": "#000",
+        "marquee_speed": 20,
+        "colorText": "#fff",
+        "link": "",
+        "marquee_height": 46,
+        "font_size": 16
       }
     },
     "header": {
@@ -56,7 +69,7 @@
     }
   },
   "order": [
-    "announcement-bar",
+    "custom_marquee_HCnXmU",
     "header"
   ]
 }

@@ -1,0 +1,54 @@
+{%- comment -%}
+  Snippet: metaobject-list
+  Usage: {% render 'metaobject-list', metaobject_handle: 'list_item' %}
+{%- endcomment -%}
+<style>
+    
+.metaobject-menus {
+  padding: 10px 0;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.metaobject-menus__item a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  text-transform: capitilize;
+}
+
+.metaobject-menus__item a:hover {
+  color: #d63384; /* example hover color */
+}
+
+
+</style>
+
+
+{%- assign menu_entries = shop.metaobjects.menus.values -%}
+
+{%- if shop.metaobjects.menus.values.count > 0 -%}
+  <ul class="metaobject-menus">
+    {%- for entry in menu_entries -%}
+      {%- assign label = entry.menu_label.value -%}
+      {%- assign link = entry.menu_link.value -%}
+
+      <li class="metaobject-menus__item">
+        {%- if link != blank -%}
+          <a href="{{ link }}" target="_blank" rel="noopener">
+            {{ label }}
+          </a>
+        {%- else -%}
+          {{ label }}
+        {%- endif -%}
+      </li>
+    {%- endfor -%}
+  </ul>
+{%- else -%}
+  <p>No menu entries found.</p>
+{%- endif -%}
