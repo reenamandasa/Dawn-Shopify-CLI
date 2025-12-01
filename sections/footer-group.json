@@ -13,47 +13,12 @@
   "sections": {
     "footer": {
       "type": "footer",
-      "blocks": {
-        "text_Hc8b4z": {
-          "type": "text",
-          "settings": {
-            "heading": "<strong>Indian-Apricot</strong>",
-            "subtext": "<p>123 Fashion Street,<br/>Downtown Avenue,<br/>New Delhi, India - 110001<br/><br/></p>"
-          }
-        },
-        "link_list_46yjnC": {
-          "type": "link_list",
-          "settings": {
-            "heading": "<strong>Menu</strong>",
-            "menu": "main-menu"
-          }
-        },
-        "link_list_FCQrpX": {
-          "type": "link_list",
-          "settings": {
-            "heading": "<strong>Information</strong>",
-            "menu": "customer-account-main-menu"
-          }
-        },
-        "brand_information_y3mBpm": {
-          "type": "brand_information",
-          "settings": {
-            "show_social": true
-          }
-        }
-      },
-      "block_order": [
-        "text_Hc8b4z",
-        "link_list_46yjnC",
-        "link_list_FCQrpX",
-        "brand_information_y3mBpm"
-      ],
       "settings": {
-        "color_scheme": "scheme-4",
+        "color_scheme": "scheme-1",
         "newsletter_enable": true,
         "newsletter_heading": "Subscribe to our emails",
         "enable_follow_on_shop": true,
-        "show_social": false,
+        "show_social": true,
         "enable_country_selector": true,
         "enable_language_selector": true,
         "payment_enable": true,
